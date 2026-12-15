@@ -296,3 +296,4 @@ site/
 # Local editor / AI-assistant files
 .claude/settings.local.json
 .cursor/
+.agent/
