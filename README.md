@@ -21,7 +21,7 @@
   <em>🏆 <strong>Grand Prize Winner</strong> — Gemini 3 Hackathon</em>
 </p>
 
-> **Multi-Agents · 2M-token compliance analysis · satellite-imagery risk detection.** Globot turns sudden supply-chain chaos into confident decisions in 60 seconds.
+> **Multi-agent review · long-document compliance analysis · satellite-imagery risk checks.** Globot walks an operator from a supply-chain disruption to a human-approved decision in about 60 seconds.
 
 <p align="center">
   <a href="https://globot-dun.vercel.app/demo"><strong>🔗 Live Demo</strong></a>
@@ -60,13 +60,13 @@ Globot is a **5-agent reasoning engine** that turns a sudden supply-chain shock 
 
 | Agent | Role |
 | --- | --- |
-| 🛰️ **Market Sentinel** | Monitors geopolitical and market signals from news/market feeds in real time |
+| 🛰️ **Market Sentinel** | Turns geopolitical and market signals into a structured risk summary (fixed sample signals in the default demo) |
 | 💰 **Risk Hedger** | Quantifies the financial impact of a route change (fuel, freight, volatility) |
 | 🚢 **Logistics Orchestrator** | Re-plans shipping routes to avoid conflict zones |
-| 📋 **Compliance Manager** | Reads 500-page insurance/compliance policies using a 2M-token context window |
-| ⚖️ **Adversarial Debate** | Red-teams every decision to catch hallucinations before a human sees it |
+| 📋 **Compliance Manager** | Checks uploaded vessel documents against port and convention requirements (CrewAI agents on Gemini 2.0 Flash, ChromaDB retrieval) |
+| ⚖️ **Adversarial Debate** | Challenges the recommendation before it reaches the human reviewer (scripted exchanges in the default demo) |
 
-**Key innovation:** Gemini Vision analyses satellite imagery to detect port congestion and canal blockages up to ~6 hours before official announcements. Every recommendation still passes a **human approval gate** before it can be treated as an action.
+**Satellite-imagery check:** Gemini 2.0 Flash looks at a Google Static Maps satellite tile for signs of port congestion or a canal blockage. Without a Google API key it returns a fixed Suez-blockage example. Every recommendation still passes a **human approval gate** before it can be treated as an action.
 
 > ▶️ See it live: **[globot-dun.vercel.app/demo](https://globot-dun.vercel.app/demo)**
 
@@ -100,7 +100,7 @@ Globot is actively maintained as a public research / demonstration project.
 2. **Multi-perspective review** — market signals, route risk, compliance document experiments, hedging calculations
 3. **Map-centric visualisation** — Deck.gl-based logistics map for ports, routes, and risk highlighting
 4. **Human approval gate** — Approve / details / override path before a recommendation is treated as an action
-5. **Optional model providers** — Ollama by default; OpenAI and other providers remain opt-in via server-side env vars
+5. **Model providers** — Gemini when `GOOGLE_API_KEY` is set, OpenAI when `OPENAI_API_KEY` is set; both configured server-side only
 
 ## Quick start
 
@@ -109,6 +109,7 @@ Globot is actively maintained as a public research / demonstration project.
 - Python 3.11
 - Node.js 20+
 - [pnpm](https://pnpm.io/) (lockfile: `frontend/pnpm-lock.yaml`)
+- PostgreSQL (connection string: `DATABASE_URL` in `backend/.env`)
 
 ### Backend
 
@@ -142,7 +143,7 @@ UI: `http://localhost:5173`
 
 1. Open `http://localhost:5173/pay`
 2. Choose **Watch Demo** → route selection (`/port`)
-3. Confirm a route (default Shanghai → Rotterdam) → **Start Simulation** (`/demo`)
+3. Confirm a route (default Shanghai → Rotterdam) → **Start Crisis Simulation** (`/demo`)
 4. Follow the activity feed and use **Approve & Execute** only after human review
 
 ## Configuration
@@ -166,8 +167,8 @@ flowchart TD
     API --> LO["🚢 Logistics Orchestrator"]
     API --> CM["📋 Compliance Manager"]
     API --> AD["⚖️ Adversarial Debate"]
-    CM --> GV["Gemini Vision<br/>satellite imagery analysis"]
-    MS --> GEM["Gemini 3 Flash<br/>reasoning"]
+    API --> GV["Gemini 2.0 Flash vision<br/>satellite tile check"]
+    MS --> GEM["Gemini 3 Flash / 2.0 Flash<br/>reasoning"]
     RH --> GEM
     LO --> GEM
     AD --> GEM
@@ -181,7 +182,7 @@ flowchart TD
 
 ### Built with
 
-Python · FastAPI · CrewAI · React · TypeScript · Vite · Deck.gl · Gemini 3 Flash · Gemini Vision · Gemini Embeddings · ChromaDB · Clerk · WebSocket
+Python · FastAPI · CrewAI · React · TypeScript · Vite · Deck.gl · Gemini 3 Flash · Gemini 2.0 Flash · Gemini Embeddings · ChromaDB · Clerk · WebSocket
 
 Longer-term maintainer automation and opt-in OpenAI usage: [docs/OPENAI_API_PLAN.md](docs/OPENAI_API_PLAN.md).
 

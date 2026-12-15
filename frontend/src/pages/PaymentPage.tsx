@@ -254,7 +254,7 @@ export const PaymentPage: React.FC = () => {
     {
       icon: <Scale className="w-6 h-6" />,
       title: 'Long Document Compliance',
-      description: 'Analyze 500-page insurance policies and sanction lists using Gemini\'s 2M token context window for instant compliance verification.',
+      description: 'Check vessel documents and sanction lists against port and convention requirements with Gemini and retrieval over a regulation knowledge base.',
     },
     {
       icon: <Ship className="w-6 h-6" />,
