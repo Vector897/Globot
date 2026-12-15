@@ -20,7 +20,7 @@ from typing import List, Dict, Any
 
 from langchain_core.documents import Document
 from langchain_community.document_loaders import PyPDFLoader, TextLoader
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 from config import get_settings
 from services.maritime_knowledge_base import get_maritime_knowledge_base
