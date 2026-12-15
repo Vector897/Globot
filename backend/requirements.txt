@@ -3,8 +3,6 @@ fastapi==0.115.6
 uvicorn[standard]==0.34.3
 starlette==0.41.3
 sse-starlette==3.0.3
-pydantic>=2.10.0
-pydantic-settings>=2.6.0
 anyio>=3.7.1,<5
 numpy>=1.26.0
 python-multipart==0.0.21
@@ -40,11 +38,14 @@ requests==2.32.5
 # Platform-specific
 uvloop==0.22.1; platform_system != "Windows"
 
-#langchain and transformers dependencies
-transformers==4.31.0
-sentence-transformers==2.3.0
-langchain==0.0.208
-langchain-chroma==0.0.208
-chromadb==0.3.24
+PyJWT>=2.8.0
+
+# RAG / vector store (chromadb version comes from crewai)
+langchain-core
+langchain-chroma>=0.2.0
+langchain-community
+langchain-text-splitters
+pypdf
+sentence-transformers>=3.0.0
 
 
