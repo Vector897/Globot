@@ -41,7 +41,7 @@ interface RAGSource {
   section?: string;
   content_snippet?: string;
   relevance_score: number;
-  azure_service: string;
+  service: string;
 }
 
 interface ReasoningStepProps {
@@ -51,7 +51,7 @@ interface ReasoningStepProps {
   title: string;
   content: string;
   confidence: number;
-  azureService: string;
+  service: string;
   sources?: RAGSource[];
   durationMs?: number;
   isActive?: boolean;
@@ -66,7 +66,7 @@ export function ReasoningStep({
   title,
   content,
   confidence,
-  azureService,
+  service,
   sources = [],
   durationMs = 0,
   isActive = false,
@@ -213,10 +213,10 @@ export function ReasoningStep({
             )}
           </div>
 
-          {/* Azure service badge */}
+          {/* Service badge */}
           <div className="flex items-center gap-1 text-white/30 bg-[#1a2332] px-2 py-1 rounded-sm">
             <Zap className="w-3 h-3 text-[#0078d4]" />
-            <span className="text-[9px]">{azureService}</span>
+            <span className="text-[9px]">{service}</span>
           </div>
         </div>
 

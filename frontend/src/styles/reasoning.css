@@ -291,24 +291,3 @@
     left: 100%;
   }
 }
-
-/* ========================================
-   Service badge
-   ======================================== */
-.azure-badge {
-  background: linear-gradient(
-    135deg,
-    rgba(0, 120, 212, 0.1) 0%,
-    rgba(0, 120, 212, 0.05) 100%
-  );
-  border: 1px solid rgba(0, 120, 212, 0.2);
-}
-
-.azure-badge:hover {
-  background: linear-gradient(
-    135deg,
-    rgba(0, 120, 212, 0.15) 0%,
-    rgba(0, 120, 212, 0.1) 100%
-  );
-  border-color: rgba(0, 120, 212, 0.3);
-}

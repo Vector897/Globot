@@ -34,7 +34,7 @@ interface RAGSource {
   section?: string;
   content_snippet?: string;
   relevance_score: number;
-  azure_service: string;
+  service: string;
 }
 
 interface DebateExchange {
