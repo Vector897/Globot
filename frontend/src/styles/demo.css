@@ -274,13 +274,6 @@
   animation: pulse 1.5s ease-in-out infinite;
 }
 
-.azure-services-panel {
-  background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(14, 165, 233, 0.08));
-  padding: 14px;
-  border-radius: 12px;
-  border: 1px solid rgba(59, 130, 246, 0.35);
-}
-
 .service-badges {
   display: flex;
   flex-direction: column;

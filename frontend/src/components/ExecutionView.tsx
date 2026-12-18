@@ -26,7 +26,7 @@ interface ExecutionStep {
   action: string;
   title: string;
   description: string;
-  azure_service: string;
+  service: string;
   duration_ms: number;
   status?: "pending" | "executing" | "complete";
 }
@@ -157,7 +157,7 @@ export function ExecutionView({
                   )}
                 </div>
 
-                {/* Duration / Azure Service */}
+                {/* Duration */}
                 <div className="text-right shrink-0">
                   <span className={`text-[10px] ${isComplete ? "text-[#5a9a7a]" : "text-white/30"}`}>
                     {isComplete ? `${(step.duration_ms / 1000).toFixed(1)}s` : isPending ? "Pending" : "..."}

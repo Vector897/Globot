@@ -53,7 +53,7 @@ CRISIS_TIMELINE = {
         "description": "United States Trade Representative announces imminent tariff hike on specific HS codes.",
         "source": "Bing News API",
         "confidence": 0.997,
-        "azure_service": "Azure Cognitive Services",
+        "service": "Market Sentinel (sample signals)",
         "timestamp": "2025-12-26T16:55:00Z",
         "affected_shipments": ["SHP-001", "SHP-003"]
     },
@@ -109,7 +109,7 @@ CRISIS_TIMELINE = {
                 "details": "Booking confirmed: BKG-998877"
             },
             {
-                "service": "Customs Form Generation (Azure Form Recognizer)",
+                "service": "Customs Form Generation (simulated)",
                 "status": "SUCCESS",
                 "details": "Generated Form 7501"
             },

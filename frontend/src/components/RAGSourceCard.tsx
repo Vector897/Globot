@@ -14,7 +14,7 @@ interface RAGSource {
   section?: string;
   content_snippet?: string;
   relevance_score: number;
-  azure_service: string;
+  service: string;
 }
 
 interface RAGSourceCardProps {
@@ -100,10 +100,10 @@ export function RAGSourceCard({ sources, compact = false }: RAGSourceCardProps) 
                     </div>
                   )}
 
-                  {/* Azure service badge */}
+                  {/* Service badge */}
                   <div className="mt-2 flex items-center gap-1">
                     <span className="text-[9px] text-white/30 bg-[#1a2332] px-1.5 py-0.5 rounded">
-                      {source.azure_service}
+                      {source.service}
                     </span>
                   </div>
                 </motion.div>

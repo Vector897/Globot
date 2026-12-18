@@ -49,7 +49,7 @@ interface RAGSource {
   section?: string;
   content_snippet?: string;
   relevance_score: number;
-  azure_service: string;
+  service: string;
 }
 
 interface CoTStep {
@@ -59,7 +59,7 @@ interface CoTStep {
   title: string;
   content: string;
   confidence: number;
-  azure_service: string;
+  service: string;
   sources?: RAGSource[];
   duration_ms?: number;
 }
@@ -99,7 +99,7 @@ interface ExecutionStep {
   action: string;
   title: string;
   description: string;
-  azure_service: string;
+  service: string;
   duration_ms: number;
   status?: "pending" | "executing" | "complete";
 }
@@ -334,7 +334,7 @@ export function AgentCoTPanel({
                         title={step.title}
                         content={step.content}
                         confidence={step.confidence}
-                        azureService={step.azure_service}
+                        service={step.service}
                         sources={step.sources}
                         durationMs={step.duration_ms}
                         isActive={index === activeStepIndex}
