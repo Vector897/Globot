@@ -7,7 +7,7 @@ import { RouteSelector } from '../components/RouteSelector';
 import { CrisisTimeline } from '../components/CrisisTimeline';
 import { DemoStartScreen } from '../components/DemoStartScreen';
 
-import { AzureBadges } from '../components/AzureBadges';
+import { ModelBadges } from '../components/ModelBadges';
 import { AgentWorkflow } from '../components/AgentWorkflow';
 import { AgentCoTPanel } from '../components/AgentCoTPanel';
 import { VisualRiskPanel } from '../components/VisualRiskPanel';
@@ -918,7 +918,7 @@ export const DemoPage: React.FC = () => {
             <div className="flex-1 overflow-y-auto">
               {sidebarTab === 'intelligence' && (
                 <>
-                  <AzureBadges />
+                  <ModelBadges />
                   <AgentCoTPanel
                     steps={cotSteps}
                     debates={debates}
