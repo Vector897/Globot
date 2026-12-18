@@ -14,7 +14,6 @@ import './App.css';
 import { DemoPage } from './pages/DemoPage';
 import { PaymentPage } from './pages/PaymentPage';
 import { PortSelectionPage } from './pages/PortSelectionPage';
-import { AdminDashboard } from './pages/admin/AdminDashboard';
 import { CommonHeader } from './components/CommonHeader';
 import { HeaderProvider } from './context/HeaderContext';
 

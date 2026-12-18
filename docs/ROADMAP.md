@@ -8,7 +8,7 @@ This roadmap describes public priorities for Globot. Items may be reordered as c
 - [ ] Document every mock data boundary in the UI and API responses
 - [ ] Add an explicit “provenance” panel for sources that back a recommendation summary
 - [ ] Harden contribution path: first-time contributor labels, clearer issue templates, dependency update cadence via Dependabot
-- [ ] Optional OpenAI-assisted **maintainer** workflows (issue triage drafts, PR review checklists) with human approval before any reply is posted — see [OPENAI_API_PLAN.md](OPENAI_API_PLAN.md)
+- [ ] Optional OpenAI-assisted **maintainer** workflows (issue triage drafts, PR review checklists) with human approval before any reply is posted
 
 ## Mid term (3–6 months)
 

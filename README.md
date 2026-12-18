@@ -8,7 +8,7 @@
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB.svg)](backend/requirements.txt)
 [![React + Vite](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB.svg)](frontend/package.json)
 [![CrewAI](https://img.shields.io/badge/Agents-CrewAI-FF6B6B.svg)](https://www.crewai.com/)
-[![Gemini 3](https://img.shields.io/badge/AI-Gemini%203-4285F4.svg)](https://deepmind.google/technologies/gemini/)
+[![Gemini 2.0 Flash](https://img.shields.io/badge/AI-Gemini%202.0%20Flash-4285F4.svg)](https://deepmind.google/technologies/gemini/)
 [![Deck.gl](https://img.shields.io/badge/Map-Deck.gl-000000.svg)](https://deck.gl/)
 
 > ### 🏆 **Ranked #1 overall — combined technical execution and business value — among 4,499 projects built by 35,508 participants worldwide at the Gemini 3 Hackathon.**
@@ -168,7 +168,7 @@ flowchart TD
     API --> CM["📋 Compliance Manager"]
     API --> AD["⚖️ Adversarial Debate"]
     API --> GV["Gemini 2.0 Flash vision<br/>satellite tile check"]
-    MS --> GEM["Gemini 3 Flash / 2.0 Flash<br/>reasoning"]
+    MS --> GEM["Gemini 2.0 Flash<br/>reasoning"]
     RH --> GEM
     LO --> GEM
     AD --> GEM
@@ -182,9 +182,7 @@ flowchart TD
 
 ### Built with
 
-Python · FastAPI · CrewAI · React · TypeScript · Vite · Deck.gl · Gemini 3 Flash · Gemini 2.0 Flash · Gemini Embeddings · ChromaDB · Clerk · WebSocket
-
-Longer-term maintainer automation and opt-in OpenAI usage: [docs/OPENAI_API_PLAN.md](docs/OPENAI_API_PLAN.md).
+Python · FastAPI · CrewAI · React · TypeScript · Vite · Deck.gl · Gemini 2.0 Flash · Gemini Embeddings · ChromaDB · Clerk · WebSocket
 
 ## Project health
 
@@ -194,7 +192,6 @@ Longer-term maintainer automation and opt-in OpenAI usage: [docs/OPENAI_API_PLAN
 | Community files | CONTRIBUTING, SECURITY, CODE_OF_CONDUCT, GOVERNANCE, SUPPORT |
 | Automation | GitHub Actions CI + Dependabot |
 | Maintainer | Primary maintainer [@Vector897](https://github.com/Vector897) with write access |
-| Codex plan | [docs/OPENAI_API_PLAN.md](docs/OPENAI_API_PLAN.md) |
 
 ## Roadmap
 
