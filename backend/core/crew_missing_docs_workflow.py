@@ -37,7 +37,7 @@ def _test_gemini_connection(api_key: str, timeout: int = 10) -> None:
     import google.generativeai as genai
     genai.configure(api_key=api_key)
     try:
-        model = genai.GenerativeModel('gemini-2.0-flash')
+        model = genai.GenerativeModel(settings.gemini_model)
         model.generate_content("ping", request_options={"timeout": timeout})
     except Exception as e:
         raise RuntimeError(f"Gemini health check failed: {type(e).__name__}: {e}") from e
@@ -66,7 +66,7 @@ def _init_llm():
         try:
             _test_gemini_connection(api_key=settings.google_api_key)
             return LLM(
-                model="gemini/gemini-2.0-flash",
+                model=f"gemini/{settings.gemini_model}",
                 api_key=settings.google_api_key
             )
         except RuntimeError as e:

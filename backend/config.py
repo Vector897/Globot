@@ -23,8 +23,11 @@ class Settings(BaseSettings):
     openai_base_url: Optional[str] = None  # 可自定义代理/自建兼容接口
     openai_model: str = "gpt-4o-mini"
     
-    # Google API (for Gemini embeddings)
+    # Google API (Gemini chat, vision and embeddings)
     google_api_key: Optional[str] = None
+    # Gemini model for the compliance crews, document OCR and the satellite tile check.
+    # gemini-2.0-flash was shut down on 2026-06-01.
+    gemini_model: str = "gemini-3.8-flash"
     
     # Google Maps API (for Static Maps - can be same or different from google_api_key)
     google_maps_api_key: Optional[str] = None
