@@ -16,7 +16,7 @@ export const ModelBadges: React.FC = () => (
     <div className="space-y-3 box-border">
       <AIAgentCard
         icon={Brain}
-        name="Gemini 2.0 Flash"
+        name="Gemini 3.8 Flash"
         role="Compliance and document agents (CrewAI)"
         status="idle"
         lastAction="Checks vessel documents against route requirements"
@@ -32,7 +32,7 @@ export const ModelBadges: React.FC = () => (
 
       <AIAgentCard
         icon={Eye}
-        name="Gemini 2.0 Flash vision"
+        name="Gemini 3.8 Flash vision"
         role="Satellite tile check"
         status="idle"
         lastAction="Looks for port congestion or a canal blockage in a map tile"

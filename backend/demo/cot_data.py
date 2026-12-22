@@ -146,7 +146,7 @@ COT_REASONING_CHAIN = [
         "title": "Sanctions List Verification",
         "content": "Cape route ports verified: Cape Town, Durban, Maputo. Cross-checked against OFAC SDN list, UN sanctions, EU restrictive measures. Result: 0 conflicts, route 100% compliant.",
         "confidence": 0.98,
-        "service": "Gemini 2.0 Flash + ChromaDB (compliance crew)",
+        "service": "Gemini 3.8 Flash + ChromaDB (compliance crew)",
         "sources": ["ofac_sanctions"],
         "duration_ms": 2100,
         "delay_seconds": 4
@@ -158,7 +158,7 @@ COT_REASONING_CHAIN = [
         "title": "Documentation Compliance Confirmed",
         "content": "Cargo documentation verified: HS Code 9018.90 (Medical Equipment) meets South Africa import requirements. Form 7501 pre-filled and ready for submission upon final approval. 89 international regulations validated.",
         "confidence": 0.96,
-        "service": "Gemini 2.0 Flash (document OCR)",
+        "service": "Gemini 3.8 Flash (document OCR)",
         "sources": ["ofac_sanctions", "maritime_safety"],
         "duration_ms": 1600,
         "delay_seconds": 3

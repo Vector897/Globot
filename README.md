@@ -8,7 +8,7 @@
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB.svg)](backend/requirements.txt)
 [![React + Vite](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB.svg)](frontend/package.json)
 [![CrewAI](https://img.shields.io/badge/Agents-CrewAI-FF6B6B.svg)](https://www.crewai.com/)
-[![Gemini 2.0 Flash](https://img.shields.io/badge/AI-Gemini%202.0%20Flash-4285F4.svg)](https://deepmind.google/technologies/gemini/)
+[![Gemini 3.8 Flash](https://img.shields.io/badge/AI-Gemini%203.8%20Flash-4285F4.svg)](https://deepmind.google/technologies/gemini/)
 [![Deck.gl](https://img.shields.io/badge/Map-Deck.gl-000000.svg)](https://deck.gl/)
 
 > ### 🏆 **Ranked #1 overall — combined technical execution and business value — among 4,499 projects built by 35,508 participants worldwide at the Gemini 3 Hackathon.**
@@ -63,10 +63,10 @@ Globot is a **5-agent reasoning engine** that turns a sudden supply-chain shock 
 | 🛰️ **Market Sentinel** | Turns geopolitical and market signals into a structured risk summary (fixed sample signals in the default demo) |
 | 💰 **Risk Hedger** | Quantifies the financial impact of a route change (fuel, freight, volatility) |
 | 🚢 **Logistics Orchestrator** | Re-plans shipping routes to avoid conflict zones |
-| 📋 **Compliance Manager** | Checks uploaded vessel documents against port and convention requirements (CrewAI agents on Gemini 2.0 Flash, ChromaDB retrieval) |
+| 📋 **Compliance Manager** | Checks uploaded vessel documents against port and convention requirements (CrewAI agents on Gemini 3.8 Flash, ChromaDB retrieval) |
 | ⚖️ **Adversarial Debate** | Challenges the recommendation before it reaches the human reviewer (scripted exchanges in the default demo) |
 
-**Satellite-imagery check:** Gemini 2.0 Flash looks at a Google Static Maps satellite tile for signs of port congestion or a canal blockage. Without a Google API key it returns a fixed Suez-blockage example. Every recommendation still passes a **human approval gate** before it can be treated as an action.
+**Satellite-imagery check:** Gemini 3.8 Flash looks at a Google Static Maps satellite tile for signs of port congestion or a canal blockage. Without a Google API key it returns a fixed Suez-blockage example. Every recommendation still passes a **human approval gate** before it can be treated as an action.
 
 > ▶️ See it live: **[globot-dun.vercel.app/demo](https://globot-dun.vercel.app/demo)**
 
@@ -100,7 +100,7 @@ Globot is actively maintained as a public research / demonstration project.
 2. **Multi-perspective review** — market signals, route risk, compliance document experiments, hedging calculations
 3. **Map-centric visualisation** — Deck.gl-based logistics map for ports, routes, and risk highlighting
 4. **Human approval gate** — Approve / details / override path before a recommendation is treated as an action
-5. **Model providers** — Gemini when `GOOGLE_API_KEY` is set, OpenAI when `OPENAI_API_KEY` is set; both configured server-side only
+5. **Model providers** — Gemini when `GOOGLE_API_KEY` is set (model from `GEMINI_MODEL`, default `gemini-3.8-flash`), OpenAI when `OPENAI_API_KEY` is set; both configured server-side only
 
 ## Quick start
 
@@ -167,8 +167,8 @@ flowchart TD
     API --> LO["🚢 Logistics Orchestrator"]
     API --> CM["📋 Compliance Manager"]
     API --> AD["⚖️ Adversarial Debate"]
-    API --> GV["Gemini 2.0 Flash vision<br/>satellite tile check"]
-    MS --> GEM["Gemini 2.0 Flash<br/>reasoning"]
+    API --> GV["Gemini 3.8 Flash vision<br/>satellite tile check"]
+    MS --> GEM["Gemini 3.8 Flash<br/>reasoning"]
     RH --> GEM
     LO --> GEM
     AD --> GEM
@@ -182,7 +182,7 @@ flowchart TD
 
 ### Built with
 
-Python · FastAPI · CrewAI · React · TypeScript · Vite · Deck.gl · Gemini 2.0 Flash · Gemini Embeddings · ChromaDB · Clerk · WebSocket
+Python · FastAPI · CrewAI · React · TypeScript · Vite · Deck.gl · Gemini 3.8 Flash · Gemini Embeddings · ChromaDB · Clerk · WebSocket
 
 ## Project health
 

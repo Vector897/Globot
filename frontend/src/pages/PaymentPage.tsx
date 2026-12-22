@@ -347,7 +347,7 @@ export const PaymentPage: React.FC = () => {
         >
           <div className="hero-badge">
             <Brain className="w-4 h-4" />
-            <span>Powered by Google Gemini 2.0</span>
+            <span>Powered by Google Gemini 3.8 Flash</span>
           </div>
 
           <h1 className="hero-title">
