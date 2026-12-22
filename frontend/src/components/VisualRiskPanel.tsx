@@ -4,7 +4,7 @@
  * Displays Gemini Vision analysis results for supply chain risks.
  * Shows satellite imagery analysis, detected risks, and recommendations.
  * 
- * Demonstrates Gemini 2.0 Flash multimodal capabilities for the hackathon.
+ * Uses the Gemini Flash model configured in the backend (GEMINI_MODEL).
  */
 
 import React from "react";

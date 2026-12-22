@@ -222,7 +222,7 @@ class OCRService:
                 """
                 
                 b64_content = base64.b64encode(content).decode('utf-8')
-                url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={self.api_key}"
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{settings.gemini_model}:generateContent?key={self.api_key}"
                 
                 payload = {
                     "contents": [{

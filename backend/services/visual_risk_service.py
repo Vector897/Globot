@@ -1,5 +1,5 @@
 """
-Visual Risk Service - Gemini 2.0 Flash Vision Analysis for Supply Chain Risks
+Visual Risk Service - Gemini Flash vision analysis for supply chain risks
 
 Uses Gemini's multimodal capabilities to analyze:
 - Satellite imagery (canal blockages, port congestion)
@@ -141,7 +141,7 @@ DEMO_PORT_CONGESTION_RESULT = VisualRiskResult(
 
 class VisualRiskAnalyzer:
     """
-    Visual Risk Analyzer using Gemini 2.0 Flash
+    Visual Risk Analyzer using the Gemini model set in settings.gemini_model
     
     Analyzes satellite imagery and video feeds to detect supply chain risks.
     Falls back to demo mock data when API is unavailable.
@@ -187,7 +187,7 @@ If no risks are detected, return: {"risks": [], "raw_analysis": "No supply chain
     def __init__(self):
         self.api_key = settings.google_api_key  # For Gemini
         self.maps_api_key = settings.google_maps_api_key or settings.google_api_key  # For Maps (fallback to same key)
-        self.model = "gemini-2.0-flash"
+        self.model = settings.gemini_model
         self.base_url = "https://generativelanguage.googleapis.com/v1beta"
         self._client: Optional[httpx.AsyncClient] = None
         logger.info(f"VisualRiskAnalyzer initialized (Gemini: {bool(self.api_key)}, Maps: {bool(self.maps_api_key)})")
